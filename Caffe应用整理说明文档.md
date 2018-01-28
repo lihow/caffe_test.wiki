@@ -1,4 +1,3 @@
-Welcome to the caffe_test wiki!
 # caffe 的两种C++调用方式  
 ## 自己编写CMaklist.txt  
 * 对于caffe的层构造不变，或者只做数据变换或者预测，不作train和test的话可以直接编写CMakelist.txt来写，**具体写法见仓库caffe_test/mnist/predict/CMakeLists.txt**
